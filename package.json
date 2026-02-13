@@ -1,0 +1,43 @@
+{
+  "name": "research-analyst",
+  "version": "1.0.0",
+  "description": "Automated SaaS idea research analyst with Telegram delivery",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "test:once": "tsx src/test.ts",
+    "test:scrapers": "tsx src/test-scrapers.ts",
+    "test:ai": "tsx src/test-ai.ts",
+    "test:telegram": "tsx src/test-telegram.ts"
+  },
+  "keywords": [
+    "saas",
+    "research",
+    "telegram",
+    "claude",
+    "automation"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "openai": "^4.28.0",
+    "@anthropic-ai/sdk": "^0.24.0",
+    "node-telegram-bot-api": "^0.66.0",
+    "axios": "^1.6.0",
+    "cheerio": "^1.0.0",
+    "puppeteer": "^21.0.0",
+    "node-cron": "^3.0.3",
+    "dotenv": "^16.4.0",
+    "winston": "^3.11.0",
+    "rss-parser": "^3.13.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/node-telegram-bot-api": "^0.64.0",
+    "@types/node-cron": "^3.0.11",
+    "typescript": "^5.3.0",
+    "tsx": "^4.7.0"
+  }
+}
